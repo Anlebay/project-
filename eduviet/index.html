@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduViet - Học nhanh hơn, tiến bộ thật hơn</title>
+  <meta name="description" content="EduViet là nền tảng học tập AI cho học sinh THCS/THPT Việt Nam, kết hợp video ngắn, quiz, roadmap tuần, phần thưởng dài hạn và dashboard phụ huynh.">
+  <meta name="keywords" content="EduViet, học tập AI, học sinh THPT, quiz, roadmap, phần thưởng học tập, phụ huynh">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.86em' font-size='86'%3E🎓%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#/" class="nav-logo" aria-label="EduViet">
+        <span class="logo-icon">🎓</span>
+        <span class="logo-text">Edu<span class="logo-accent">Viet</span></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#/" class="nav-link active" data-page="home"><span>🏠</span><span>Trang chủ</span></a>
+        <a href="#/roadmap" class="nav-link" data-page="roadmap"><span>🗓️</span><span>Lộ trình</span></a>
+        <a href="#/courses" class="nav-link" data-page="courses"><span>📚</span><span>Bài học</span></a>
+        <a href="#/quiz" class="nav-link" data-page="quiz"><span>📝</span><span>Kiểm tra</span></a>
+        <a href="#/rewards" class="nav-link" data-page="rewards"><span>🎁</span><span>Thưởng</span></a>
+        <a href="#/parent" class="nav-link" data-page="parent"><span>👪</span><span>Phụ huynh</span></a>
+        <a href="#/ai-tutor" class="nav-link" data-page="ai-tutor"><span>🤖</span><span>AI Tutor</span></a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-notification" id="btn-notification" title="Thông báo">
+          <span>🔔</span>
+          <span class="notification-badge">3</span>
+        </button>
+        <div class="user-avatar" title="Minh Anh">
+          <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=student-minh-anh" alt="Avatar học sinh">
+          <span class="user-status"></span>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Mở menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="main-content" id="app"></main>
+
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <span class="logo-icon">🎓</span>
+            <span class="logo-text">Edu<span class="logo-accent">Viet</span></span>
+          </div>
+          <p class="footer-desc">Hệ sinh thái học tập nơi phần thưởng kéo học sinh quay lại, còn thiết kế học tập giúp các em tiến bộ thật.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Học tập</h4>
+          <ul>
+            <li><a href="#/roadmap">Lộ trình tuần</a></li>
+            <li><a href="#/courses">Video 30-60 giây</a></li>
+            <li><a href="#/quiz">Quiz & kiểm tra</a></li>
+            <li><a href="#/ai-tutor">AI Tutor</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Gia đình</h4>
+          <ul>
+            <li><a href="#/parent">Dashboard phụ huynh</a></li>
+            <li><a href="#/rewards">Hệ thống thưởng</a></li>
+            <li><a href="#/teacher">Đối tác giáo viên</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Liên hệ</h4>
+          <ul>
+            <li>📧 contact@eduviet.vn</li>
+            <li>📞 1900 xxxx</li>
+            <li>📍 TP. Hồ Chí Minh, Việt Nam</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 EduViet. Learning-first reward platform.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/courses.js"></script>
+  <script src="js/pages/course-detail.js"></script>
+  <script src="js/pages/quiz.js"></script>
+  <script src="js/pages/ai-tutor.js"></script>
+  <script src="js/pages/teacher.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
